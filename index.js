@@ -1,6 +1,8 @@
 import app from './app.js';
 import 'dotenv/config'
 
-app.listen(process.env.PORT, () => {
+let port = process.env.PORT || 3000
+
+app.listen(port, () => {
     console.log('Сервер запущен...');
 });
