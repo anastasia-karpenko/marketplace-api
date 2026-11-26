@@ -1,0 +1,41 @@
+openapi: 3.0.3
+info:
+  title: dfsdfsd
+  version: 0.0.1
+servers: 
+  - url: http://localhost:3000
+paths: 
+  /register:
+    post:
+      summary: Регистрация
+      responses: 
+        '201': 
+          description: Пользователь создан
+        '400':
+          description: Некорректные данные
+      requestBody: 
+        required: true
+        content: 
+          application/json: 
+            schema:
+              $ref: '#/components/schemas/Listing'
+components:
+  schemas:
+    Listing:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 1
+        title:
+          type: string
+          example: Велосипед
+        description:
+          type: string
+          example: Горный велосипед в хорошем состоянии
+        price:
+          type: number
+          example: 15000
+        userId:
+          type: integer
+          example: 2
