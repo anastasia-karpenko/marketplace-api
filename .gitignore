@@ -2,5 +2,4 @@ node_modules
 generated
 dev.db
 test.db
-prisma/migrations
 package-lock.json
